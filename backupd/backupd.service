@@ -1,0 +1,10 @@
+[Unit]
+Description=User Backup Daemon
+
+[Service]
+ExecStart=/usr/bin/python3 /home/dawuncel/backupd/backupd.py
+Restart=always
+
+[Install]
+WantedBy=default.target
+
